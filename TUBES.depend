@@ -1,0 +1,31 @@
+# depslib dependency file v1.0
+1797130299 source:d:\tugas\strukdat\c++\tubes\main.cpp
+	<iostream>
+	<string>
+	"mll.h"
+	"bst.h"
+	"fitur.h"
+
+1797129713 source:d:\tugas\strukdat\c++\tubes\bst.cpp
+	"BST.h"
+
+1797008778 d:\tugas\strukdat\c++\tubes\bst.h
+	"MLL.h"
+	<iostream>
+
+1795844103 d:\tugas\strukdat\c++\tubes\mll.h
+	<iostream>
+	<string>
+
+1795869875 source:d:\tugas\strukdat\c++\tubes\mll.cpp
+	<iostream>
+	<string>
+	"MLL.h"
+
+1797129913 source:d:\tugas\strukdat\c++\tubes\fitur.cpp
+	"FITUR.h"
+
+1797129913 d:\tugas\strukdat\c++\tubes\fitur.h
+	"mll.h"
+	"bst.h"
+
